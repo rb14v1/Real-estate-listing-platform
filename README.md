@@ -1,5 +1,7 @@
 # EstateFinder — Real Estate Listing Platform
 
+*(Repository: Real-estate-listing-platform)*
+
 A full-stack **Real Estate Listing Platform** built with **React (Vite + JavaScript)**, **Python (FastAPI)**, and **MongoDB (PyMongo)**.
 
 > **Important Security Notice (Learning & Portfolio Project):**
